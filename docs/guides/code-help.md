@@ -66,12 +66,24 @@ The status bar says which Python you're writing. Tap it (it says **MicroPython**
 
 CircuitPython boards never get MicroPython-only suggestions.
 
+## When your program stops with an error
+
+If a Run stops with an error, a card under the console says what went wrong in plain words and what to try. It works offline and needs no AI.
+
+- For a typo in a name, a missing import or a missing colon, the green button fixes it for you (**Ctrl+Z** undoes it). Run again to check.
+- **Go to line N** puts the cursor on the line. The line is marked in red until you run again.
+- For a library the board hasn't got, **Get libraries** opens the place to install it.
+- Closed the card? Right-click the console and choose **Explain this error**, or choose **Explain the last error** in the command palette.
+
+The board's own error text stays in the console above the card, word for word.
+
 ## Ask AI, when you want it
 
 Snakie keeps AI out of the way: there is no AI button on screen. When you want it, in the desktop app:
 
 - press **Ctrl+I** (**⌘I** on a Mac) to ask about the file you're editing, or
-- open the command palette (**Ctrl+Shift+P**, or **F1**), type `ask ai`, and choose **Ask AI about this file** or **Ask AI about the console output**.
+- open the command palette (**Ctrl+Shift+P**, or **F1**), type `ask ai`, and choose **Ask AI about this file** or **Ask AI about the console output**, or
+- press **Ask AI about this** on an error's card. That sends only the error and the few lines above it.
 
 The Ask AI panel opens on the right and says what it is sending. Close it with its **✕**. AI uses your own Claude, Gemini or Copilot account: set it up in **Settings ▸ AI**.
 
