@@ -66,6 +66,25 @@ The status bar says which Python you're writing. Tap it (it says **MicroPython**
 
 CircuitPython boards never get MicroPython-only suggestions.
 
+## Ask AI, when you want it
+
+Snakie keeps AI out of the way: there is no AI button on screen. When you want it, in the desktop app:
+
+- press **Ctrl+I** (**⌘I** on a Mac) to ask about the file you're editing, or
+- open the command palette (**Ctrl+Shift+P**, or **F1**), type `ask ai`, and choose **Ask AI about this file** or **Ask AI about the console output**.
+
+The Ask AI panel opens on the right and says what it is sending. Close it with its **✕**. AI uses your own Claude, Gemini or Copilot account: set it up in **Settings ▸ AI**.
+
+- **AI help starts off for students.** Switch it on in **Settings ▸ AI**, or choose **Turn on AI help** in the command palette.
+- **In the browser** (app.snakie.org), AI isn't available. The browser version doesn't send your code to an AI service. The palette's **Get the Snakie desktop app** shows where to download it.
+
+### For teachers: switch AI off for a class
+
+- In the course builder, open **Course settings** and set **AI help for pupils** to **Off in this course**. New courses start with it off. Pupils who open the course from its link see no AI anywhere, including the command palette and AI autocomplete, for as long as that browser tab is open.
+- For a school bookmark or class link without a course, add `ai=off`, for example `https://app.snakie.org/?role=student&ai=off`.
+
+This isn't a lock. A pupil who opens Snakie without your link, or on another computer, isn't covered.
+
 ## Where to go next
 
 - [Run and stop your code](run-and-stop.md)
