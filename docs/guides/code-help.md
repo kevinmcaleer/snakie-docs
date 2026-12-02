@@ -79,16 +79,18 @@ The board's own error text stays in the console above the card, word for word.
 
 ## Ask AI, when you want it
 
-Snakie keeps AI out of the way: there is no AI button on screen. When you want it, in the desktop app:
+Snakie keeps AI out of the way: there is no AI button on screen. When you want it:
 
 - press **Ctrl+I** (**⌘I** on a Mac) to ask about the file you're editing, or
 - open the command palette (**Ctrl+Shift+P**, or **F1**), type `ask ai`, and choose **Ask AI about this file** or **Ask AI about the console output**, or
 - press **Ask AI about this** on an error's card. That sends only the error and the few lines above it.
 
-The Ask AI panel opens on the right and says what it is sending. Close it with its **✕**. AI uses your own Claude, Gemini or Copilot account: set it up in **Settings ▸ AI**.
+The Ask AI panel opens on the right and says what it is sending. Close it with its **✕**. AI uses your own AI account: set it up in **Settings ▸ AI**. The first time, Snakie asks whether you're 18 or older, because most AI services require it.
 
-- **AI help starts off for students.** Switch it on in **Settings ▸ AI**, or choose **Turn on AI help** in the command palette.
-- **In the browser** (app.snakie.org), AI isn't available. The browser version doesn't send your code to an AI service. The palette's **Get the Snakie desktop app** shows where to download it.
+- **On the desktop**, you can use Claude, ChatGPT (OpenAI), Gemini, Grok or GitHub Copilot. Your key is kept in your computer's keychain.
+- **In the browser** (app.snakie.org), you can use Claude, ChatGPT (OpenAI) or Gemini with your own API key. Your browser sends your question straight to that service, and Snakie has no server in between. The key is kept until you close the tab, unless you tick **Save the key on this device**. Don't save it on a shared computer such as a school Chromebook, because anyone using that browser could spend your credit. Use a key with a spending limit.
+- **AI is hidden for students.** Teachers and makers see it. You choose your role in **Settings**.
+- If a school or work network blocks AI sites, Ask AI says so. Try another network, or the desktop app.
 
 ### For teachers: switch AI off for a class
 
