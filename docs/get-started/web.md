@@ -88,13 +88,19 @@ all work over the board.
 
 ## Online vs. the desktop app
 
-The web version has almost everything — including talking to a real board (above)
-and installing packages. One thing still needs the desktop app:
+The web version has almost everything, including talking to a real board (above),
+installing packages and [flashing firmware](../guides/flash-firmware.md) onto a
+Pico or an ESP32 in Chrome or Edge. A few things still need the desktop app for
+now:
 
-- **Flashing** MicroPython firmware onto a blank board.
+- **Source control** (Git): the Source Control panel is desktop only.
+- **Python linting**: the squiggles that point out mistakes as you type.
+- **Saving files to a CircuitPython board** over USB.
+- **Making your own parts**: on the web you can use and share parts, but not
+  save your own copies.
 
-For that, [install the desktop app](install.md) — it's free for macOS, Windows
-and Linux.
+These are all on their way to the web. Until then,
+[install the desktop app](install.md): it's free for macOS, Windows and Linux.
 
 !!! tip "Bookmark it"
     Add **[app.snakie.org](https://app.snakie.org)** to your bookmarks or home

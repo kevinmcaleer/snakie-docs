@@ -38,8 +38,8 @@ Open **[app.snakie.org](https://app.snakie.org)** in Safari and you can:
 !!! warning "Your files live in the browser"
     On an iPad, the Projects folder is stored in Safari's website storage.
     That's real, persistent storage — but **clearing website data deletes it**.
-    For work you care about, save a copy somewhere else too (for example with
-    [Git](version-control.md), or by pasting important code into a note).
+    For work you care about, save a copy somewhere else too (for example by
+    pasting important code into a note).
 
 ### What an iPad can't do
 
@@ -53,7 +53,7 @@ Being honest: Safari on iPadOS has no Web Serial, so an iPad **can't talk to a r
 | Use the instruments and Board View | ✅ | ✅ |
 | Build robots in the 3-D Robot View | ✅ | ✅ |
 | Program a real board over USB | ✅ | ❌ |
-| Flash MicroPython firmware | ❌ (needs the [desktop app](../get-started/install.md)) | ❌ |
+| Flash MicroPython firmware | ✅ (in Chrome, see [Flash firmware](flash-firmware.md)) | ❌ |
 
 ## Where to go next
 
